@@ -1,4 +1,13 @@
-## Hi there 👋
+## Hello! Information about me is below!
+
+### Personal Info
+- Name: Ryan
+- Pronouns: she/they 🏳️‍⚧️
+
+
+
+
+
 
 <!--
 **RJK289/RJK289** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
