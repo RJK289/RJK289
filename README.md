@@ -5,7 +5,7 @@
 - Pronouns: she/they 🏳️‍⚧️
 
 ### About me!
-I'm Ryan, a computer science student with a primary interest in cybersecurity.
+I'm Ryan, a digital studies student with an interest in UX/UI and technology.
 I've worked with technologies such as HTML, CSS, Python, C, Java, Virtual Machines, WireShark, Linux/UNIX,
 and I'm constantly working on learning more.
 
